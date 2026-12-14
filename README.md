@@ -37,7 +37,7 @@ Tahapan analisis meliputi:
 
 Hasil analisis digunakan untuk mengetahui karakteristik frekuensi kejadian gempa bumi serta mengevaluasi kesesuaian data terhadap Distribusi Poisson melalui perbandingan nilai rata-rata dan varians.
 
-Perhitungan lengkap dan hasil analisis dapat dilihat pada folder `hasil-analisis`.
+Perhitungan lengkap dan hasil analisis dapat dilihat pada sheet `data_gempa` dan `data_manual`.
 
 ## 5. Tujuan Repository
 
