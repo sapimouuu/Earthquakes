@@ -28,29 +28,17 @@ Tahapan analisis meliputi:
 6. Perhitungan peluang kumulatif menggunakan Cumulative Distribution Function (CDF).
 7. Interpretasi hasil analisis.
 
-## 3. Struktur Repository
-
-```text
-Statistika-Gempa/
-├── README.md
-├── dataset/
-│   ├── dataset_asli.xlsx
-│   └── dataset_200_baris.xlsx
-└── hasil-analisis/
-    └── analisis_statistika.xlsx
-```
-
-## 4. Tools yang Digunakan
+## 3. Tools yang Digunakan
 
 - Microsoft Excel – Pengolahan dataset dan perhitungan statistika.
 - Kaggle – Sumber dataset penelitian.
 
-## 5. Hasil Analisis
+## 4. Hasil Analisis
 
 Hasil analisis digunakan untuk mengetahui karakteristik frekuensi kejadian gempa bumi serta mengevaluasi kesesuaian data terhadap Distribusi Poisson melalui perbandingan nilai rata-rata dan varians.
 
 Perhitungan lengkap dan hasil analisis dapat dilihat pada folder `hasil-analisis`.
 
-## 6. Tujuan Repository
+## 5. Tujuan Repository
 
 Repository ini dibuat sebagai dokumentasi tugas proyek mata kuliah Statistika yang berisi dataset, proses pengolahan, dan hasil analisis distribusi Poisson terhadap kejadian gempa bumi di Indonesia.
